@@ -76,6 +76,18 @@
     "instagram",
     "google"
    ]
+  },
+  {
+   "file": "20261127-130701-vid-20261124-195622.mp4",
+   "date": "2026-11-29",
+   "platforms": [
+    "facebook",
+    "instagram",
+    "facebook-reel",
+    "instagram-reel",
+    "tiktok"
+   ],
+   "music": "dapur-hangat"
   }
  ]
 }
